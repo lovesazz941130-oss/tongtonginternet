@@ -14,6 +14,22 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'AW-18564433551');
 </script>
+<!-- Meta Pixel — 통통인터넷 홈페이지 픽셀 (1501928965217249) -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1501928965217249');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1501928965217249&ev=PageView&noscript=1"
+/></noscript>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230B2A5B'/%3E%3Ccircle cx='32' cy='32' r='17' fill='%23fff'/%3E%3Cpath d='M20 27h8M36 27h8' stroke='%230B2A5B' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M23 37c2.4 2.9 5 4.3 9 4.3s6.6-1.4 9-4.3' stroke='%230B2A5B' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="통통인터넷 | 인터넷·TV·유심 3초 견적 비교">
@@ -2024,6 +2040,10 @@ $("#leadForm").addEventListener("submit", async e => {
       "value": 1.0,
       "currency": "KRW"
     });
+  }
+  // Meta Pixel Lead 전환 1회 기록 — 웹훅 전송 성공 시점
+  if (typeof fbq === "function") {
+    fbq("track", "Lead");
   }
 
   // 완료 화면
