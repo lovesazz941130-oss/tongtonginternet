@@ -6,14 +6,16 @@
 <title>통통인터넷 | 인터넷·TV·유심 3초 견적 비교, 설치 당일 현금 사은품</title>
 <meta name="description" content="SK브로드밴드·KT·LG유플러스·스카이라이프·LG헬로비전 인터넷·TV·유심 조건을 한 번에 비교하고, 설치 당일 현금 사은품을 계좌로 받으세요. 상담 무료, 주민등록번호 직접 요구 없음.">
 <meta name="theme-color" content="#0B2A5B">
-<!-- Google Ads 전환 추적 — 홈페이지 상담 신청 완료 (AW-18564433551) -->
+<!-- Google 태그(gtag.js) — Google Ads 전환 추적(AW-18564433551) + GA4(G-HM9WF51TH4). 로더는 이 한 개만 사용 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18564433551"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'AW-18564433551');
+gtag('config', 'G-HM9WF51TH4');
 </script>
+<!-- GTM: Google Tag Manager에 컨테이너를 만든 뒤 해당 ID로 이 자리에 추가 예정 (현재 컨테이너 없음) -->
 <!-- Meta Pixel — 통통인터넷 홈페이지 픽셀 (1501928965217249) -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -2045,6 +2047,12 @@ $("#leadForm").addEventListener("submit", async e => {
       "send_to": "AW-18564433551/uVwdCJDf0b8dEI-Nm5RF",
       "value": 1.0,
       "currency": "KRW"
+    });
+    // GA4 generate_lead 1회 기록 — 같은 성공 시점
+    gtag("event", "generate_lead", {
+      "send_to": "G-HM9WF51TH4",
+      "currency": "KRW",
+      "value": 1
     });
   }
   // Meta Pixel Lead 전환 1회 기록 — 웹훅 전송 성공 시점
